@@ -1,0 +1,38 @@
+{
+  "features": [
+    "Recencia_Dias",
+    "Frecuencia_Compras",
+    "Gasto_Total_USD"
+  ],
+  "k": 4,
+  "etiquetas": {
+    "2": "S1 - Alto valor, alta frecuencia",
+    "1": "S2 - Valor medio, activo",
+    "3": "S3 - Bajo valor, baja frecuencia",
+    "0": "S4 - Alta inactividad, baja satisfacción"
+  },
+  "orden": [
+    "S1 - Alto valor, alta frecuencia",
+    "S2 - Valor medio, activo",
+    "S3 - Bajo valor, baja frecuencia",
+    "S4 - Alta inactividad, baja satisfacción"
+  ],
+  "perfiles": {
+    "S1 - Alto valor, alta frecuencia": {
+      "descripcion": "Segmento de mayor valor: 19,1 % de los clientes y 57,7 % del gasto total. Recencia media de 12,9 días, 17,5 pedidos y gasto promedio de 2.530,7 USD (ticket de 144,3 USD y 3,8 artículos por orden). Es el grupo más antiguo (28,6 meses) y el más satisfecho (4,7). Predomina el canal App Móvil (58,1 %) y la categoría Tecnología (36,2 %). El descuento promedio (12,8 %) es igual al de la base, así que su gasto no depende de promociones.",
+      "oferta": "Programa de fidelización premium: envío gratis y prioritario, acceso anticipado a lanzamientos de Tecnología, atención dedicada y programa de referidos. Priorizar beneficios de experiencia sobre descuentos."
+    },
+    "S2 - Valor medio, activo": {
+      "descripcion": "Segmento más numeroso: 31,3 % de los clientes y 25,1 % del gasto. Recencia media de 36,3 días, 8,7 pedidos y gasto promedio de 671,5 USD (ticket de 76,9 USD). Satisfacción alta (4,2) y canales repartidos entre App Móvil (41,5 %) y Web Desktop (37,2 %). Tienen hábito de compra, pero con frecuencia y ticket muy por debajo del S1, por lo que tienen potencial de crecimiento.",
+      "oferta": "Programa de puntos por niveles con meta de ascenso al segmento S1, combos y venta cruzada en categorías complementarias, y recordatorios de recompra según su ciclo de compra."
+    },
+    "S3 - Bajo valor, baja frecuencia": {
+      "descripcion": "Clientes de reciente adquisición: 24,2 % de la base pero solo 2,9 % del gasto. Antigüedad media de 4,4 meses, 2,4 pedidos, gasto promedio de 101,8 USD y el ticket más bajo (42,5 USD). Llegan sobre todo por Social Commerce (43,3 %) y compran Moda y Accesorios (36,8 %) y Salud y Belleza (24,1 %). Satisfacción media (3,9) y aún sin hábito de recompra.",
+      "oferta": "Secuencia de bienvenida (onboarding), cupón con fecha límite para la segunda compra, envío gratis en el segundo pedido y recomendaciones de su categoría favorita."
+    },
+    "S4 - Alta inactividad, baja satisfacción": {
+      "descripcion": "Clientes inactivos: 25,3 % de la base y 14,2 % del gasto. Recencia media de 191,9 días (unos 6 meses sin comprar) tras un historial intermedio (5,6 pedidos, 469,1 USD). Tienen la satisfacción más baja (3,2) y 37,5 % de ellos califica por debajo de 3. Predomina Web Desktop (54,3 %). La combinación de inactividad y baja satisfacción indica alto riesgo de fuga; la causa exacta requiere confirmarla con una encuesta.",
+      "oferta": "Campaña de reactivación: encuesta breve con incentivo para identificar la causa de la insatisfacción, oferta de regreso personalizada con vigencia corta y compensación a los clientes con calificación baja."
+    }
+  }
+}
